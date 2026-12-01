@@ -41,9 +41,10 @@ To resolve this issue:
 
 ## Instructor
 
-Instructor name
+Scott Simpson
 
-Instructor description
+<p>Scott Simpson is an independent content creator specializing in technology courses. </p>
+<p>Scott teaches with a focus on Linux, SQL, Python, and IT infrastructure. His passion for computers and teaching began at a young age, leading to a career that included roles at Apple, at lynda․com, and later as a senior staff instructor at LinkedIn Learning. With an MA in education from San Diego State University, Scott has honed his skills in crafting engaging and informative technical content.</p>
 
                             
 
