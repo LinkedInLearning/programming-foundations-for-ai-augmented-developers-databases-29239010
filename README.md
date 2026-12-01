@@ -1,5 +1,5 @@
-# COURSENAME
-This is the repository for the LinkedIn Learning course `course-name`. The full course is available from [LinkedIn Learning][lil-course-url].
+# Programming Foundations for AI-Augmented Developers: Databases
+This is the repository for the LinkedIn Learning course `Programming Foundations for AI-Augmented Developers: Databases`. The full course is available from [LinkedIn Learning][lil-course-url].
 
 ![lil-thumbnail-url]
 
